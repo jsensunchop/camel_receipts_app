@@ -1,0 +1,8 @@
+{
+  "elements": {},
+  "imports": [
+    "package:camel_receipts_app/features/receipts/domain/entities/price_record.dart",
+    "package:camel_receipts_app/features/receipts/domain/entities/product.dart",
+    "package:camel_receipts_app/features/receipts/domain/entities/receipt.dart"
+  ]
+}

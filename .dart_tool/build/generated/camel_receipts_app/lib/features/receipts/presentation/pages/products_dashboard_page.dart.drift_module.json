@@ -1,0 +1,13 @@
+{
+  "elements": {},
+  "imports": [
+    "package:camel_receipts_app/features/receipts/domain/entities/price_record.dart",
+    "package:camel_receipts_app/features/receipts/presentation/states/product_analytics_state.dart",
+    "package:fl_chart/fl_chart.dart",
+    "package:flutter/material.dart",
+    "package:flutter/src/widgets/framework.dart",
+    "package:flutter_riverpod/flutter_riverpod.dart",
+    "package:intl/intl.dart",
+    "package:camel_receipts_app/features/receipts/presentation/providers/product_analysis_provider.dart"
+  ]
+}

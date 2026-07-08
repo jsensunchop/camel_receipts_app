@@ -1,0 +1,68 @@
+{
+  "elements": {
+    "AnalyticsDao": {
+      "id": {
+        "library_uri": "package:camel_receipts_app/features/receipts/data/datasources/local/analytics_dao.dart",
+        "name": "AnalyticsDao"
+      },
+      "declaration": {
+        "source_uri": "package:camel_receipts_app/features/receipts/data/datasources/local/analytics_dao.dart",
+        "offset": 381,
+        "name": "AnalyticsDao"
+      },
+      "references": [
+        {
+          "library_uri": "package:camel_receipts_app/features/receipts/data/datasources/local/tables.dart",
+          "name": "products"
+        },
+        {
+          "library_uri": "package:camel_receipts_app/features/receipts/data/datasources/local/tables.dart",
+          "name": "receipts"
+        },
+        {
+          "library_uri": "package:camel_receipts_app/features/receipts/data/datasources/local/tables.dart",
+          "name": "price_records"
+        }
+      ],
+      "type": "dao",
+      "tables": [
+        {
+          "library_uri": "package:camel_receipts_app/features/receipts/data/datasources/local/tables.dart",
+          "name": "products"
+        },
+        {
+          "library_uri": "package:camel_receipts_app/features/receipts/data/datasources/local/tables.dart",
+          "name": "receipts"
+        },
+        {
+          "library_uri": "package:camel_receipts_app/features/receipts/data/datasources/local/tables.dart",
+          "name": "price_records"
+        }
+      ],
+      "views": [],
+      "includes": [],
+      "queries": [],
+      "dart_type": {
+        "elements": [
+          {
+            "lexeme": "AnalyticsDao",
+            "import_uri": "package:camel_receipts_app/features/receipts/data/datasources/local/analytics_dao.dart"
+          }
+        ]
+      },
+      "database": {
+        "elements": [
+          {
+            "lexeme": "AppDatabase",
+            "import_uri": "package:camel_receipts_app/features/receipts/data/datasources/local/app_database.dart"
+          }
+        ]
+      }
+    }
+  },
+  "imports": [
+    "package:drift/drift.dart",
+    "package:camel_receipts_app/features/receipts/data/datasources/local/app_database.dart",
+    "package:camel_receipts_app/features/receipts/data/datasources/local/tables.dart"
+  ]
+}

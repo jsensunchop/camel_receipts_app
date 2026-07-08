@@ -1,0 +1,11 @@
+{
+  "elements": {},
+  "imports": [
+    "package:drift/drift.dart",
+    "package:camel_receipts_app/features/receipts/domain/entities/price_record.dart",
+    "package:camel_receipts_app/features/receipts/domain/entities/receipt.dart",
+    "package:camel_receipts_app/features/receipts/data/datasources/local/analytics_dao.dart",
+    "package:camel_receipts_app/features/receipts/data/datasources/local/app_database.dart",
+    "package:camel_receipts_app/features/receipts/data/repositories/receipt_repository.dart"
+  ]
+}

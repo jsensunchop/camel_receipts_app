@@ -1,0 +1,10 @@
+{
+  "elements": {},
+  "imports": [
+    "package:flutter/material.dart",
+    "package:flutter_riverpod/flutter_riverpod.dart",
+    "package:go_router/go_router.dart",
+    "package:camel_receipts_app/features/receipts/presentation/pages/maunal_entry_page.dart",
+    "package:camel_receipts_app/features/receipts/presentation/pages/products_dashboard_page.dart"
+  ]
+}

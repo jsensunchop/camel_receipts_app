@@ -1,0 +1,1 @@
+{"valid_import":true,"imports":[{"uri":"package:drift/drift.dart","transitive":false}],"elements":[{"kind":"table","name":"products","dart_name":"Products"},{"kind":"table","name":"receipts","dart_name":"Receipts"},{"kind":"table","name":"price_records","dart_name":"PriceRecords"}]}

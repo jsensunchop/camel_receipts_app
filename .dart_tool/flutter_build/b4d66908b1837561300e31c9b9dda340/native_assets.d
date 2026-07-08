@@ -1,0 +1,1 @@
+ /Users/juansebastianensunchopicon/Documents/receipts/camel_receipts_app/.dart_tool/flutter_build/b4d66908b1837561300e31c9b9dda340/native_assets.yaml: 

@@ -1,0 +1,12 @@
+{
+  "elements": {},
+  "imports": [
+    "package:camel_receipts_app/features/receipts/presentation/providers/save_receipt_provider.dart",
+    "package:flutter/material.dart",
+    "package:flutter_riverpod/flutter_riverpod.dart",
+    "package:go_router/go_router.dart",
+    "package:uuid/uuid.dart",
+    "package:camel_receipts_app/features/receipts/domain/entities/price_record.dart",
+    "package:camel_receipts_app/features/receipts/domain/entities/receipt.dart"
+  ]
+}
